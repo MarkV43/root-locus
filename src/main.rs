@@ -23,11 +23,11 @@ async fn main() {
 
     let mut tot = 0;
 
-    let mut a_roots = vec![
+    let mut b_roots = vec![
         PolynomialRoot::RealSingle(0.5),
         PolynomialRoot::RealSingle(-1.0),
     ];
-    let mut b_roots = vec![
+    let mut a_roots = vec![
         PolynomialRoot::RealSingle(-2.0),
         PolynomialRoot::ComplexPair(Complex::<f32>::new(-1.0, 2.0)),
     ];
